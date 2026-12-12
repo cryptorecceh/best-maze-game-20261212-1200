@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; min-height: 100%;
+  background: #06141a radial-gradient(1200px 700px at 50% 30%, #0d2b36 0%, #06141a 70%);
+  font-family: Georgia, 'Times New Roman', serif; color: #e8dcc0;
+}
+#stage {
+  min-height: 100vh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 10px; padding: 14px;
+}
+#game {
+  width: min(1280px, 98vw); height: auto; aspect-ratio: 16 / 9;
+  border: 3px solid #2e5a66; border-radius: 10px;
+  box-shadow: 0 18px 60px rgba(0,0,0,.65), 0 0 0 6px #0a2029;
+  background: #081c24; cursor: pointer; touch-action: manipulation;
+}
+#hint { margin: 0; font-size: 15px; letter-spacing: .04em; color: #9fc3c9; text-align: center; }
